@@ -2,6 +2,8 @@
 
 Search Swedish job ads and see which ones really need Swedish, before you spend an evening on the application.
 
+**[Open "Swedish Required?" Page here](https://monikagacsi.github.io/swedish-required/)**
+
 ![The page, with jobs sorted into four categories](docs/screenshot.png)
 
 Type a job title, pick a county or a city if you like, and every ad from [Platsbanken](https://arbetsformedlingen.se/platsbanken/) lands in one of four categories, with the sentence that put it there:
@@ -24,7 +26,7 @@ npm install
 npm run dev
 ```
 
-Then open the address it prints, usually http://localhost:5173.
+Then open the address it prints, usually `http://localhost:5173`. That address only works on your own computer, while the command is running.
 
 ## Tests
 
