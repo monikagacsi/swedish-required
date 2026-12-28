@@ -1,0 +1,33 @@
+{
+  "name": "swedish-required",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Search Swedish job ads and see which ones really need Swedish.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:page": "playwright test --project=computer --project=phone",
+    "test:live": "playwright test --project=live",
+    "test:all": "npm run typecheck && npm test && npm run test:page",
+    "pictures": "playwright test design readme --project=computer --project=phone --project=picture --update-snapshots"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/overpass": "^6.0.1"
+  },
+  "overrides": {
+    "playwright-core": "1.63.0"
+  }
+}

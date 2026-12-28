@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swedish Required?</title>
+  <meta name="description" content="Search Swedish job ads and see which ones really need Swedish before you apply.">
+  <meta name="theme-color" content="#00508F">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="wrap top">
+    <p class="name">Swedish Required?</p>
+    <div class="board">
+      <div class="board-line">
+        <h1>Know if a job needs Swedish before you apply</h1>
+        <form id="search" role="search">
+          <input id="query" type="search" aria-label="Job title" placeholder="Job title" autocomplete="off" enterkeyhint="search" maxlength="200">
+          <select id="county" aria-label="County"></select>
+          <select id="city" aria-label="City"></select>
+          <button type="submit">Find jobs</button>
+        </form>
+      </div>
+    </div>
+    <div id="categories" class="categories" role="group" aria-label="Show one category"></div>
+  </header>
+
+  <main class="wrap results">
+    <div class="bar">
+      <h2 id="summary-heading" tabindex="-1"><span id="summary" role="status"></span></h2>
+      <button id="show-all" class="outline" type="button" hidden>Show all categories</button>
+      <label><input id="hide-quiet" type="checkbox">Hide ads that don’t mention Swedish</label>
+      <label><input id="hide-must" type="checkbox">Hide Swedish required</label>
+    </div>
+    <div id="results"></div>
+    <button id="more" class="outline more" type="button" hidden>Load more jobs</button>
+    <noscript><p>This page needs JavaScript to search for jobs.</p></noscript>
+    <p class="source">Job ads come from <a href="https://arbetsformedlingen.se/platsbanken/">Platsbanken</a>. The labels are worked out from each ad’s text and can be wrong, so read the ad before you decide.</p>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
